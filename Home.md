@@ -1,1 +1,1 @@
-Welcome to the FRaMED-2.0 wiki!
+See [install](https://github.com/Eden-06/FRaMED-2.0/wiki/Install) for step by step installation instructions
