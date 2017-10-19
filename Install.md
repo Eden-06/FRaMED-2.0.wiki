@@ -14,7 +14,7 @@
   * `Eclipse->File-Import` select framed2 github repository
   * `Eclipse->File-Import` select crom githbub repository `https://github.com/Eden-06/CROM`
 
-* Fix java level for in crom metamodel package:
+* Fix java level for crom metamodel package:
   * metamodel--> MetaInf-> Manifest: java 1.8
   * metamodel--> genmodel --> compliance level: 8
 
