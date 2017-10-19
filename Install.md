@@ -12,7 +12,7 @@
 
 * Import framed2 and crom code from github:
   * `Eclipse->File-Import` select framed2 github repository
-  * `Eclipse->File-Import` select crom githbub repository `https://github.com/Eden-06/CROM`
+  * `Eclipse->File-Import` select crom github repository `https://github.com/Eden-06/CROM`
 
 * Fix java level for crom metamodel package:
   * metamodel--> MetaInf-> Manifest: java 1.8
