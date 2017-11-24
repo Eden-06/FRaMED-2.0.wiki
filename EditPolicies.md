@@ -31,39 +31,39 @@ The following provides an overview of these different approaches.
 ### Edit Policies in Eclipse EuGENia
 
 ## notes
-added to following funcions:
-canCreate:
-	DataTypePattern::canCreate ICreateContext
-	AttributePattern::canCreate ICreateContext
-	CompartmentTypePattern::canCreate ICreateContext
-	GroupPattern::canCreate ICreateContext
-	ModelPattern::canCreate ICreateContext
-	NaturalTypePattern::canCreate ICreateContext
-	OperationTypePattern::canCreate ICreateContext
-	RoleTypePattern::canCreate ICreateContext
-	FulfilmentPattern::canCreate ICreateConnectionContext
-	InheritancePattern::canCreate ICreateConnectionContext
-	RelationshipPattern::canCreate ICreateConnectionContext
-	AbstractInterRelationshipConstraintPattern::canCreate ICreateConnectionContext
-	AbstractIntraRelationshipConstraintPattern::canCreate ICreateContext
-	AbstractRoleConstraintPattern::canCreate ICreateConnectionContext
+* added to following funcions:
+* canCreate:
+* 	DataTypePattern::canCreate ICreateContext
+* 	AttributePattern::canCreate ICreateContext
+* 	CompartmentTypePattern::canCreate ICreateContext
+* 	GroupPattern::canCreate ICreateContext
+* 	ModelPattern::canCreate ICreateContext
+* 	NaturalTypePattern::canCreate ICreateContext
+* 	OperationTypePattern::canCreate ICreateContext
+* 	RoleTypePattern::canCreate ICreateContext
+* 	FulfilmentPattern::canCreate ICreateConnectionContext
+* 	InheritancePattern::canCreate ICreateConnectionContext
+* 	RelationshipPattern::canCreate ICreateConnectionContext
+* 	AbstractInterRelationshipConstraintPattern::canCreate ICreateConnectionContext
+* 	AbstractIntraRelationshipConstraintPattern::canCreate ICreateContext
+* 	AbstractRoleConstraintPattern::canCreate ICreateConnectionContext
 
-canAdd:
-	FulfilmentPattern
-	InheritancePattern
-	RelationshipPattern
-	RelationshipExclusionConstraintPattern
-	RelationshipImplicationConstraintPattern
+* canAdd:
+* 	FulfilmentPattern
+* 	InheritancePattern
+* 	RelationshipPattern
+* 	RelationshipExclusionConstraintPattern
+* 	RelationshipImplicationConstraintPattern
 
-	For all in folder:
-		AbstractInterRelationshipConstraintPattern
-		AbstractIntraRelationshipConstraintPattern
-		AbstractRoleConstraintPattern
+* 	For all in folder:
+* 		AbstractInterRelationshipConstraintPattern
+* 		AbstractIntraRelationshipConstraintPattern
+* 		AbstractRoleConstraintPattern
 
-	AttributeOperationCommonPattern
-	CompartmentTypePattern
-	GroupPattern
-	DataTypePattern
-	ModelPattern
-	NaturalTypePattern
-	RoleTypePattern
+* 	AttributeOperationCommonPattern
+* 	CompartmentTypePattern
+* 	GroupPattern
+* 	DataTypePattern
+* 	ModelPattern
+* 	NaturalTypePattern
+* 	RoleTypePattern
