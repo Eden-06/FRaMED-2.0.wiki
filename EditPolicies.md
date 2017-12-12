@@ -30,6 +30,19 @@ The following provides an overview of these different approaches.
 
 ### Edit Policies in Eclipse EuGENia
 
+### DSL considerations
+example Policy:
+### old FRaMED-1 syntax
+~~~~
+p3_behavior : !(CommandName ORMAttributeOperationCreate && ParentType CompartmentType)
+~~~~
+
+### possible OCL syntax
+~~~~
+context ORMAttributeOperationCreate inv: self.parent.type == "CompartmentType"
+~~~~
+
+
 ## notes
 * added to following funcions:
 * canCreate:
