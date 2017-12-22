@@ -51,7 +51,7 @@ To be read as: Palette Entry X is ((**always**|**never**) *visible*|*visible if*
 | Total                 |        |       | `Intra_Relationship_Constraints` |
 | Cyclic                |        |       | `Intra_Relationship_Constraints` |
 | Acyclic               |        |       | `Intra_Relationship_Constraints` |
-| Compartment           |        |  (X)  |  ~~`Contains_Compartments`~~ (Not Available Yet)|
+| Compartment           |        | **X** | `Contains_Compartments`          |
 | Natural Type          |        | **X** |                                  |
 | Data Type             |        | **X** |                                  |
 | Group                 |        | **X** |                                  |
@@ -81,6 +81,5 @@ To be read as: Palette Entry X is ((**always**|**never**) *visible*|*visible if*
 | Parthood_Constraints|
 | Compartment_Structure|
 | Participants|
-| (Contains_Compartments)| Feature not yet selectable and therefore without impact, but in the above tables already used (and crossed out)|
 | Playable_By_Defining_Compartment|
 | Data_Type_Inheritance|
