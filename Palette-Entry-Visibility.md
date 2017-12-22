@@ -59,7 +59,6 @@ To be read as: Palette Entry X is ((**always**|**never**) *visible*|*visible if*
 | Operation             |        |       |`(Role_Behavior OR Compartment_Behavior)`|
 | Attribute             |        |       |`(Role_Properties OR Compartment_Properties)`|
 | Inheritance           |        |       |`(Role_Inheritance OR (Compartment_Inheritance AND Contains_Compartments))`|
-| Role_Model            |         |       | `!Compartment_Types`|
 
 # Features Without Impact on Palette Entry Visibility
 
