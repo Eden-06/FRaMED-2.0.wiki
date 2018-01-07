@@ -32,14 +32,10 @@ Lösung/Erfolgskriterien
 Meilensteine:
         + Der EditPolicy Handler wird von allen relevanten Stellen im Code aufgerufen
         + EditPolcyHandler kann bei jedem Aufruf auf die entsprechende FeatureConfiguration zugreifen
-
         - Liste aller möglichen Edit Policies aufgestellt
                 auf welche Informationen muss zu Prüfung zugegriffen werden?
-
         - Liste möglicher Beschreibungssprachen für EditPolicies aufgestellt
                 Tabelle mit Kriterien/Requirements, Vor/Nachteile,
-
         - Auswahl/Implementierung der Beschreibungssprache
         - Prüfung ob es Konflikte zwischen Policies gibt (SAT Solver praktikabel?)
-
         - Mehrere EditPolicies werden geladen
