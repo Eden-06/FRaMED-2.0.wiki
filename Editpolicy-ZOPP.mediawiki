@@ -1,0 +1,45 @@
+Problem?
+        Spezifikation von Editpolicies in dynamischen Produktlinien ist schwer:
+                (1a) Edit Policies sind überall im Code verteilt, schlecht zu Warten/Anzupassen
+                (1b) Es gibt kein Mechanismus um Edit Policies wiederzuverwenden --> Duplicate Code
+                (1c) Edit Policies sind abhängig von Feature Konfigurationen daher komplexe Abfragen.
+                (1d) Editpolicies können nicht modular spezifiziert werden
+        (2) Konsistenz von Editpolicies kann nicht geprüft werden (stehen Regeln im Konflikt?)
+        (3) EditPolicies können nur im Code durch Programmierer geändert werden
+
+Ziele?
+        (1a, 1b) Edit Policies sollen in einem extra Modul behandelt werden.
+        (1c) Abhängig von den ausgewählten Features werden Policies vorausgewählt. So werden nur aktivierte Policies geprüft.
+        (1d) Möglichkeit zum modularisiertem Hinzufügen von Edit Policies.
+        (2) Konflikte zwischen Policies sollen erkannt werden.
+        (3) Nutzung einer extra DSL zum Beschreiben von Edit Policies
+                Kriterien für Auswahl einer geeigneten DSL
+                        logische Operatoren, komplexe Ausdrücke
+                        Zugriff auf beliebige Eigenschaften von Kontext, zB parent->name,
+                        DSL kann mit eigenen Funktionen erweitert werden
+                        Policies können abhängig von Features definiert werden
+                        Möglichkeit zur Trennung von Featurekonfiguration und Policies (in FRaMED 1 durch Mapping gelöst)
+                        Überführungsmöglichkeit in logisches Model zur Konsistenzüberprüfung (2)
+                Sonstige Eigenschaften:
+                        - Implementierungsaufwand, Wartbarkeit, Erweiterbarkeit
+
+Lösung/Erfolgskriterien
+        (1a, 1b) Editpolicies werden in einem separatem Package ui.editPolicies geprüft
+        (1c) Bei jedem Ändern der Konfiguration wird die Liste der zu prüfenden Policies aktualisiert.
+        (1d, 2) Es können beliebig viele Editpolicy Dateien geladen werden, welche auf Konflikte geprüft werden (Umformung zu SAT)
+        (3) Es wird eine passende Beschreibungssprache (gemäß den in Zielen genannten Kriterien) genutzt
+
+Meilensteine:
+        + Der EditPolicy Handler wird von allen relevanten Stellen im Code aufgerufen
+        + EditPolcyHandler kann bei jedem Aufruf auf die entsprechende FeatureConfiguration zugreifen
+
+        - Liste aller möglichen Edit Policies aufgestellt
+                auf welche Informationen muss zu Prüfung zugegriffen werden?
+
+        - Liste möglicher Beschreibungssprachen für EditPolicies aufgestellt
+                Tabelle mit Kriterien/Requirements, Vor/Nachteile,
+
+        - Auswahl/Implementierung der Beschreibungssprache
+        - Prüfung ob es Konflikte zwischen Policies gibt (SAT Solver praktikabel?)
+
+        - Mehrere EditPolicies werden geladen
