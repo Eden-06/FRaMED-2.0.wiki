@@ -37,15 +37,9 @@ example Policy:
 p3_behavior : !(CommandName ORMAttributeOperationCreate && ParentType CompartmentType)
 ~~~~
 
-### possible OCL syntax
-~~~~
-context ORMAttributeOperationCreate inv: self.parent.type == "CompartmentType"
-~~~~
-
-
 ## notes
-* added to following funcions:
-* canCreate:
+added to following funcions:
+canCreate:
 * 	DataTypePattern::canCreate ICreateContext
 * 	AttributePattern::canCreate ICreateContext
 * 	CompartmentTypePattern::canCreate ICreateContext
@@ -61,7 +55,7 @@ context ORMAttributeOperationCreate inv: self.parent.type == "CompartmentType"
 * 	AbstractIntraRelationshipConstraintPattern::canCreate ICreateContext
 * 	AbstractRoleConstraintPattern::canCreate ICreateConnectionContext
 
-* canAdd:
+canAdd:
 * 	FulfilmentPattern
 * 	InheritancePattern
 * 	RelationshipPattern
@@ -80,3 +74,8 @@ context ORMAttributeOperationCreate inv: self.parent.type == "CompartmentType"
 * 	ModelPattern
 * 	NaturalTypePattern
 * 	RoleTypePattern
+
+
+## AQL
+https://www.eclipse.org/acceleo/documentation/aql.html
+
