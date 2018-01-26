@@ -39,6 +39,10 @@ p3_behavior : !(CommandName ORMAttributeOperationCreate && ParentType Compartmen
 
 ## notes
 added to following funcions:
+
+canReconnect:
+
+*       TODO
 canCreate:
 * 	DataTypePattern::canCreate ICreateContext
 * 	AttributePattern::canCreate ICreateContext
