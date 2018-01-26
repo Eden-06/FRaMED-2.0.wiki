@@ -40,6 +40,10 @@ p3_behavior : !(CommandName ORMAttributeOperationCreate && ParentType Compartmen
 ## notes
 added to following funcions:
 
+canStartConnection:
+
+*       TODO source, target type 
+
 canReconnect:
 
 *       TODO
