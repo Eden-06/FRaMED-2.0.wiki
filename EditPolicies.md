@@ -87,3 +87,30 @@ canAdd:
 ## AQL
 https://www.eclipse.org/acceleo/documentation/aql.html
 
+## Beschreibungen von Edit Policies in separaten Modulen
+1) Aufteilen der Policies in Action und Constraints.
+2) Policies werden mit OR verknüpft
+
+        FEATURE/true/false:     (Action)            => (Constraints)
+        FEATURE_X:              (Create Fulfilment) => (Source=NType && Target=CType)
+
+Policies werden anhand ihrer action (Create/Add/Reconnect/Start Fulfilment/Inheritance) gruppiert.
+Beim Prüfen einer Action werden die Constrains aller Module OR verknüpft
+
+Falls man Regeln einschränken möchte (AND Verknüpfen) kann man die mit dem keyword replace kennzeichen
+
+
+### Beispiel:
+Im default Module wird Fulfillment von NaturalType zu CompartmentType erlaubt.
+In Module2 und Module3 werden DataType und CompartmentType als Source zur Action Create Fulfillment hinzugefügt
+
+DefaultModule
+        true: (Create Fulfillment) => StepOut=1 && Source=NaturalType && Target=CompartmentType
+
+Module2
+        FEATURE_X: (Create Fulfillment) => StepOut=1 && Source=DataType && Target=CompartmentType
+
+Module3
+        FEATURE_Y: (Create Fulfillment) => StepOut=1 && Source=CompartmentType && Target=CompartmentType
+
+
