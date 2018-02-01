@@ -88,9 +88,10 @@ canAdd:
 https://www.eclipse.org/acceleo/documentation/aql.html
 
 ## Beschreibungen von Edit Policies in separaten Modulen
-1) Aufteilen der Policies in Action und Constraints.
-2) Policies werden mit OR verknüpft
+* Aufteilen der Policies in Action und Constraints.
+* Policies werden mit OR verknüpft
 
+Syntax:
         FEATURE/true/false:     (Action)            => (Constraints)
         FEATURE_X:              (Create Fulfilment) => (Source=NType && Target=CType)
 
