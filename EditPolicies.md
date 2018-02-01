@@ -92,6 +92,7 @@ https://www.eclipse.org/acceleo/documentation/aql.html
 * Policies werden mit OR verknüpft
 
 Syntax:
+
         FEATURE/true/false:     (Action)            => (Constraints)
         FEATURE_X:              (Create Fulfilment) => (Source=NType && Target=CType)
 
@@ -103,15 +104,18 @@ Falls man Regeln einschränken möchte (AND Verknüpfen) kann man die mit dem ke
 
 ### Beispiel:
 Im default Module wird Fulfillment von NaturalType zu CompartmentType erlaubt.
-In Module2 und Module3 werden DataType und CompartmentType als Source zur Action Create Fulfillment hinzugefügt
+In Module2 und Module3 werden noch DataType und CompartmentType als Source erlaubt.
 
 DefaultModule
+
         true: (Create Fulfillment) => StepOut=1 && Source=NaturalType && Target=CompartmentType
 
 Module2
+
         FEATURE_X: (Create Fulfillment) => StepOut=1 && Source=DataType && Target=CompartmentType
 
 Module3
+
         FEATURE_Y: (Create Fulfillment) => StepOut=1 && Source=CompartmentType && Target=CompartmentType
 
 
