@@ -9,6 +9,8 @@
   * epsilon
   * xtend
   * xtext
+  * emf compare
+
 
 * Import framed2 and crom code from github:
   * `Eclipse->File-Import` select framed2 github repository
