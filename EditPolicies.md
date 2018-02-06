@@ -56,7 +56,7 @@ canCreate:
 * 	NaturalTypePattern::canCreate ICreateContext
 * 	OperationTypePattern::canCreate ICreateContext
 * 	RoleTypePattern::canCreate ICreateContext
-* 	FulfilmentPattern::canCreate ICreateConnectionContext
+* 	FulfillmentPattern::canCreate ICreateConnectionContext
 * 	InheritancePattern::canCreate ICreateConnectionContext
 * 	RelationshipPattern::canCreate ICreateConnectionContext
 * 	AbstractInterRelationshipConstraintPattern::canCreate ICreateConnectionContext
@@ -64,7 +64,7 @@ canCreate:
 * 	AbstractRoleConstraintPattern::canCreate ICreateConnectionContext
 
 canAdd:
-* 	FulfilmentPattern
+* 	FulfillmentPattern
 * 	InheritancePattern
 * 	RelationshipPattern
 * 	RelationshipExclusionConstraintPattern
@@ -94,9 +94,9 @@ https://www.eclipse.org/acceleo/documentation/aql.html
 Syntax:
 
         FEATURE/true/false:     (Action)            => (Constraints)
-        FEATURE_X:              (Create Fulfilment) => (Source=NType && Target=CType)
+        FEATURE_X:              (Create Fulfillment) => (Source=NType && Target=CType)
 
-Policies werden anhand ihrer Action (Create/Add/Reconnect/Start Fulfilment/Inheritance) gruppiert.
+Policies werden anhand ihrer Action (Create/Add/Reconnect/Start Fulfillment/Inheritance) gruppiert.
 Beim Prüfen einer Action werden die Constrains aller Module OR verknüpft
 
 Falls Regeln eingeschränkt werden sollen (AND Verknüpfung), kann das Keyword replace genutzt werden.
@@ -117,5 +117,4 @@ Module2
 Module3
 
         FEATURE_Y: (Create Fulfillment) => StepOut=1 && Source=CompartmentType && Target=CompartmentType
-
 
