@@ -99,7 +99,7 @@ Syntax:
 Policies werden anhand ihrer action (Create/Add/Reconnect/Start Fulfilment/Inheritance) gruppiert.
 Beim Prüfen einer Action werden die Constrains aller Module OR verknüpft
 
-Falls man Regeln einschränken möchte (AND Verknüpfen) kann man die mit dem keyword replace kennzeichen
+Falls Regeln eingeschränkt werden sollen (AND Verknüpfung), kann das Keyword replace genutzt werden.
 
 
 ### Beispiel:
