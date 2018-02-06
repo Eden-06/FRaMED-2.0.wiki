@@ -96,7 +96,7 @@ Syntax:
         FEATURE/true/false:     (Action)            => (Constraints)
         FEATURE_X:              (Create Fulfilment) => (Source=NType && Target=CType)
 
-Policies werden anhand ihrer action (Create/Add/Reconnect/Start Fulfilment/Inheritance) gruppiert.
+Policies werden anhand ihrer Action (Create/Add/Reconnect/Start Fulfilment/Inheritance) gruppiert.
 Beim Prüfen einer Action werden die Constrains aller Module OR verknüpft
 
 Falls Regeln eingeschränkt werden sollen (AND Verknüpfung), kann das Keyword replace genutzt werden.
