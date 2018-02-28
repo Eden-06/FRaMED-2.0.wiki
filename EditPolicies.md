@@ -84,23 +84,18 @@ canAdd:
 * 	RoleTypePattern
 
 
-## AQL
-https://www.eclipse.org/acceleo/documentation/aql.html
-
 ## Beschreibungen von Edit Policies in separaten Modulen
 * Aufteilen der Policies in Action und Constraints.
 * Policies werden mit OR verknüpft
 
-Syntax:
-
-        FEATURE/true/false:     (Action)            => (Constraints)
-        FEATURE_X:              (Create Fulfillment) => (Source=NType && Target=CType)
-
 Policies werden anhand ihrer Action (Create/Add/Reconnect/Start Fulfillment/Inheritance) gruppiert.
 Beim Prüfen einer Action werden die Constrains aller Module OR verknüpft
 
-Falls Regeln eingeschränkt werden sollen (AND Verknüpfung), kann das Keyword replace genutzt werden.
+Syntax:
 
+        (create fulfillment) true=>constraint
+
+Falls Regeln eingeschränkt werden sollen (AND Verknüpfung), kann das Keyword override genutzt werden.
 
 ### Beispiel:
 Im default Module wird Fulfillment von NaturalType zu CompartmentType erlaubt.
@@ -108,13 +103,18 @@ In Module2 und Module3 werden noch DataType und CompartmentType als Source erlau
 
 DefaultModule
 
-        true: (Create Fulfillment) => StepOut=1 && Source=NaturalType && Target=CompartmentType
+        Create Fulfillment {
+            true => isStepOut() and isSource(NaturalType) and isTarget(CompartmentType)
+        }
 
 Module2
-
-        FEATURE_X: (Create Fulfillment) => StepOut=1 && Source=DataType && Target=CompartmentType
+        Create Fulfillment {
+            FEATURE_X => isStepOut() and isSource(DataType) and isTarget(CompartmentType)
+        }
 
 Module3
 
-        FEATURE_Y: (Create Fulfillment) => StepOut=1 && Source=CompartmentType && Target=CompartmentType
+        Create Fulfillment {
+            FEATURE_Y => isStepOut() and isSource(CompartmentType) and isTarget(CompartmentType)
+        }
 
