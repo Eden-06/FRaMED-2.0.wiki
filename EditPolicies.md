@@ -91,10 +91,6 @@ canAdd:
 Policies werden anhand ihrer Action (Create/Add/Reconnect/Start Fulfillment/Inheritance) gruppiert.
 Beim Prüfen einer Action werden die Constrains aller Module OR verknüpft
 
-Syntax:
-
-        (create fulfillment) true=>constraint
-
 Falls Regeln eingeschränkt werden sollen (AND Verknüpfung), kann das Keyword override genutzt werden.
 
 ### Beispiel:
