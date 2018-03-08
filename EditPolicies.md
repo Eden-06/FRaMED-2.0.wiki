@@ -114,3 +114,5 @@ Module3
             FEATURE_Y => isStepOut() and isSource(CompartmentType) and isTarget(CompartmentType)
         }
 
+
+![](https://raw.githubusercontent.com/Eden-06/FRaMED-2.0/feature-editpolicy/org.framed.iorm.editpolicymodel/EditpolicymodelDiagram.png)
