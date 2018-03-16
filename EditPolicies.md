@@ -87,6 +87,8 @@ canAdd:
 * 	NaturalTypePattern
 * 	RoleTypePattern
 
+canDelete:
+*       notNeeded
 
 ## Beschreibungen von Edit Policies in separaten Modulen
 * Aufteilen der Policies in Action und Constraints.
