@@ -22,6 +22,36 @@ Having Edit Policy Rules in java, makes it diffuclt to maintain and editing/upda
 FRaMED, Sirius, GMF and EuGENia use different approaches to write and maintain Edit Policies.
 The following provides an overview of these different approaches.
 
+***
+The following criteria are used to compare different Editpolicy implementations:
+1. Expressiveness
+    * What kind of expressions can be evaluated?
+
+2. Changeability
+    * How are policies configured?
+    * Possibilities:
+      * modifying the editors sourcecode.
+      * configuration via separate configuration file.
+
+2. Extensibility
+    * How can policies be extended?
+    * Possibilities:
+      * Existing policies need to be replaced.
+      * Multiple policies for one feature can be configured.
+
+3. Modularity
+    * Can policies be split up in separate modules?
+
+4. Conflict awareness
+    * can conflicting policies be identified?
+***
+
+|           | Expressiveness   | Changeability   | Extensibility  | Modularity | Conflict awareness |
+|-----------| ---------------- |:---------------:| --------------:|------------|--------------------|
+| Sirius    |                  |                 | $1600          |            |                    |
+| GMF       |                  |                 |   $12          |            |                    |
+|graphiti   |                  |                 |    $1          |            |                    |
+
 ### Edit Policies in FRaMED
 
 ### Edit Policies in Eclipse Sirius
@@ -29,6 +59,9 @@ The following provides an overview of these different approaches.
 ### Edit Policies in Eclipse GMF
 
 ### Edit Policies in Eclipse EuGENia
+
+Comparison of Editpolicy implementations:
+
 
 ### DSL considerations
 example Policy:
