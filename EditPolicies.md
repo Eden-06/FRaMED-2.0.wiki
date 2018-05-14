@@ -48,9 +48,9 @@ The following criteria are used to compare different Editpolicy implementations:
 
 |           | Expressiveness   | Changeability   | Extensibility  | Modularity | Conflict awareness |
 |-----------| ---------------- |:---------------:| --------------:|------------|--------------------|
-| Sirius    |                  |                 | $1600          |            |                    |
-| GMF       |                  |                 |   $12          |            |                    |
-|graphiti   |                  |                 |    $1          |            |                    |
+| Sirius    |                  |                 |                |            |                    |
+| GMF       |                  |                 |                |            |                    |
+|graphiti   |                  |                 |                |            |                    |
 
 ### Edit Policies in FRaMED
 
