@@ -46,24 +46,19 @@ The following criteria are used to compare different Editpolicy implementations:
     * can conflicting policies be identified?
 
 5. Uses Feature Configuration
+    * are policies are evaluated based on feature configuration?
+
 ***
 
-|            | Expressiveness  | Changeability |   Extensibility  |    Modularity     | Conflict awareness | Uses Feature Configuration | 
-|------------| --------------- |---------------| -----------------|-------------------|--------------------|---|
-|     GEF    |  any, Java Code |  Sourcecoude  | Fully extensible | needs custom code |           No   | No |
-|  graphiti  |  any, Java Code |  Sourcecoude  | Fully extensible | needs custom code |           No   | No |
-| GMF/Sirius |  any, Java Code |  Sourcecoude  | Fully extensible | needs custom code |           No   | No |
-| Custom DSL |  custom DSL     |  DSL-Editor   | Fully extensible | separate Files for each module | Yes   | Yes |
+|            | Expressiveness  | Changeability |   Extensibility  |    Modularity     | Conflict awareness | Feature Configuration | 
+|------------| --------------- |---------------| -----------------|------------------------|-------|-----|
+|     GEF    |  any, Java Code |  Sourcecoude  | Fully extensible | using separate classes |  No   | No  |
+|  graphiti  |  any, Java Code |  Sourcecoude  | Fully extensible | using separate classes |  No   | No  |
+| GMF/Sirius |  any, Java Code |  Sourcecoude  | Fully extensible | using separate classes |  No   | No  |
+|FRaMED-1 DSL|  custom DSL     |  DSL-Editor   | Fully extensible | No, only one DSL file  | Todo  | Yes |
+|FRaMED-2 DSL|  custom DSL     |  DSL-Editor   | Fully extensible | Yes, separate DSL files | Todo  | Yes |
 
-### Edit Policies in FRaMED
-
-### Edit Policies in Eclipse Sirius
-
-### Edit Policies in Eclipse GMF
-
-### Edit Policies in Eclipse EuGENia
-
-Comparison of Editpolicy implementations:
+![](https://raw.githubusercontent.com/nullsub/framed_editpolicy/master/editors.png)
 
 
 ### DSL considerations
