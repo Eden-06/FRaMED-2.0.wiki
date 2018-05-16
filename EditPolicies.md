@@ -44,13 +44,16 @@ The following criteria are used to compare different Editpolicy implementations:
 
 4. Conflict awareness
     * can conflicting policies be identified?
+
+5. Uses Feature Configuration
 ***
 
-|           | Expressiveness   | Changeability   | Extensibility  | Modularity | Conflict awareness |
-|-----------| ---------------- |:---------------:| --------------:|------------|--------------------|
-| Sirius    |                  |                 |                |            |                    |
-| GMF       |                  |                 |                |            |                    |
-|graphiti   |                  |                 |                |            |                    |
+|            | Expressiveness  | Changeability |   Extensibility  |    Modularity     | Conflict awareness | Uses Feature Configuration | 
+|------------| --------------- |---------------| -----------------|-------------------|--------------------|---|
+|     GEF    |  any, Java Code |  Sourcecoude  | Fully extensible | needs custom code |           No   | No |
+|  graphiti  |  any, Java Code |  Sourcecoude  | Fully extensible | needs custom code |           No   | No |
+| GMF/Sirius |  any, Java Code |  Sourcecoude  | Fully extensible | needs custom code |           No   | No |
+| Custom DSL |  custom DSL     |  DSL-Editor   | Fully extensible | separate Files for each module | Yes   | Yes |
 
 ### Edit Policies in FRaMED
 
