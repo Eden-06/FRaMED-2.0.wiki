@@ -1,6 +1,7 @@
 ## What are Edit Policies
 Edit Policies are Rules responsible for user actions. Edit Policies are queried whether a user action is allowed to be executed or not. User actions can be:
 * Create
+* Add
 * Delete
 * Move
 * Select
@@ -16,7 +17,7 @@ canConnectInheritence() {
 }
 ~~~~
 
-In FRaMED, Edit Policies depend on a feature Configuration. This configuration can be changed by the user during runtime.
+In FRaMED, Edit Policies depend on a feature configuration. This configuration can be changed by the user during runtime.
 Having Edit Policy Rules in java, makes it diffuclt to maintain and editing/update lots of EditPolicy rules.
 
 FRaMED, Sirius, GMF and EuGENia use different approaches to write and maintain Edit Policies.
@@ -43,10 +44,10 @@ The following criteria are used to compare different Editpolicy implementations:
     * Can policies be split up in separate modules?
 
 4. Conflict awareness
-    * can conflicting policies be identified?
+    * Aan conflicting policies be identified?
 
 5. Uses Feature Configuration
-    * are policies are evaluated based on feature configuration?
+    * Are policies evaluated based on feature configuration?
 
 ***
 
@@ -68,65 +69,12 @@ example Policy:
 p3_behavior : !(CommandName ORMAttributeOperationCreate && ParentType CompartmentType)
 ~~~~
 
-## notes
-added to following funcions:
-
-canDirectEdit(IDirectEditingContext editingContext)
-
-*       TODO
-
-canStartConnection:
-
-*       TODO source, target type 
-
-canReconnect:
-
-*       TODO
-canCreate:
-* 	DataTypePattern::canCreate ICreateContext
-* 	AttributePattern::canCreate ICreateContext
-* 	CompartmentTypePattern::canCreate ICreateContext
-* 	GroupPattern::canCreate ICreateContext
-* 	ModelPattern::canCreate ICreateContext
-* 	NaturalTypePattern::canCreate ICreateContext
-* 	OperationTypePattern::canCreate ICreateContext
-* 	RoleTypePattern::canCreate ICreateContext
-* 	FulfillmentPattern::canCreate ICreateConnectionContext
-* 	InheritancePattern::canCreate ICreateConnectionContext
-* 	RelationshipPattern::canCreate ICreateConnectionContext
-* 	AbstractInterRelationshipConstraintPattern::canCreate ICreateConnectionContext
-* 	AbstractIntraRelationshipConstraintPattern::canCreate ICreateContext
-* 	AbstractRoleConstraintPattern::canCreate ICreateConnectionContext
-
-canAdd:
-* 	FulfillmentPattern
-* 	InheritancePattern
-* 	RelationshipPattern
-* 	RelationshipExclusionConstraintPattern
-* 	RelationshipImplicationConstraintPattern
-
-* 	For all in folder:
-* 		AbstractInterRelationshipConstraintPattern
-* 		AbstractIntraRelationshipConstraintPattern
-* 		AbstractRoleConstraintPattern
-
-* 	AttributeOperationCommonPattern
-* 	CompartmentTypePattern
-* 	GroupPattern
-* 	DataTypePattern
-* 	ModelPattern
-* 	NaturalTypePattern
-* 	RoleTypePattern
-
-canDelete:
-*       notNeeded
-
 ## Beschreibungen von Edit Policies in separaten Modulen
 * Aufteilen der Policies in Action und Constraints.
 * Policies werden mit OR verknüpft
 
 Policies werden anhand ihrer Action (Create/Add/Reconnect/Start Fulfillment/Inheritance) gruppiert.
-Beim Prüfen einer Action werden die Constrains aller Module OR verknüpft
+Beim Prüfen einer Action werden die Constrains aller Module OR verknüpft.
 
 Falls Regeln eingeschränkt werden sollen (AND Verknüpfung), kann das Keyword override genutzt werden.
 
