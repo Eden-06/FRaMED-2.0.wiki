@@ -1,4 +1,4 @@
-[[HOME]] > [[USERS]] > [[FIRST STEPS]]
+[[HOME]] > [[FIRST STEPS]]
 
 ## Starting the Editor
 
