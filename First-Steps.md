@@ -20,3 +20,6 @@ Starting the UI is easy after you have set up the project (using the installatio
  3. Choose a filename and click on Finish
 
 Now the editor will be opened and you can start creating your role model.
+
+## Saving A Role Model
+Saving a role model will create (or update) two files - the graphical model and the corresponding semantic model. During the save action, the model transformation (cf. [[Transformation]]) is triggered, and the graphical representation is transformed into a *CROM* model.
