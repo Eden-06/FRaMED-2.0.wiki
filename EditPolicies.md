@@ -55,7 +55,7 @@ The following criteria are used to compare different Editpolicy implementations:
 |------------| --------------- |---------------| -----------------|------------------------|-------|-----|
 |     GEF    |  any, Java Code |  Sourcecoude  | Fully extensible | using separate classes |  No   | No  |
 |  graphiti  |  any, Java Code |  Sourcecoude  | Fully extensible | using separate classes |  No   | No  |
-| GMF/Sirius |  AQL expression |  GUI Editor   | AQL with access to java methods | none |  No   | No  |
+| GMF/Sirius | Aceleo/AQL expression | GUI Editor | Expressions can access java methods | none | No | No |
 |FRaMED-1 DSL|  custom DSL     |  DSL-Editor   | Fully extensible | No, only one DSL file  | Todo  | Yes |
 |FRaMED-2 DSL|  custom DSL     |  DSL-Editor   | Fully extensible | Yes, separate DSL files | Todo  | Yes |
 
