@@ -34,7 +34,7 @@ The following criteria are used to compare different Editpolicy implementations:
       * modifying the editors sourcecode.
       * configuration via separate configuration file.
 
-2. Extensibility
+2. Complementing existing policies
     * How can policies be extended?
     * Possibilities:
       * Existing policies need to be replaced.
@@ -51,11 +51,11 @@ The following criteria are used to compare different Editpolicy implementations:
 
 ***
 
-|            | Expressiveness  | Changeability |   Extensibility  |    Modularity     | Conflict awareness | Feature Configuration | 
+|            | Expressiveness  | Changeability | Complementing policies | Modularity  | Conflict awareness | Feature Configuration | 
 |------------| --------------- |---------------| -----------------|------------------------|-------|-----|
-|     GEF    |  any, Java Code |  Sourcecoude  | Fully extensible | using separate classes |  No   | No  |
+|     GEF    |  any, Java Code |  Sourcecoude  | complementable in Sourcecode | using separate classes |  No   | No  |
 |  graphiti  |  any, Java Code |  Sourcecoude  | Fully extensible | using separate classes |  No   | No  |
-| GMF/Sirius | Aceleo/AQL expression | GUI Editor | Expressions can access java methods | none | No | No |
+| GMF/Sirius | Aceleo/AQL, java accessable | GUI Editor | extendable using separate trees | none | No | using custom expressions |
 |FRaMED-1 DSL|  custom DSL     |  DSL-Editor   | Fully extensible | No, only one DSL file  | Todo  | Yes |
 |FRaMED-2 DSL|  custom DSL     |  DSL-Editor   | Fully extensible | Yes, separate DSL files | Todo  | Yes |
 
