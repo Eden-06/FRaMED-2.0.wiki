@@ -18,7 +18,7 @@ Here, each step of the installation process is presented.
        * Search for `graphiti`
        * Select it, click on *"Finish"*, and complete the installation
    * Install *Xtext*
-       * Search for `xtend`
+       * Search for `xtext`
        * Select it, click on *"Finish"*, and complete the installation
 4. Import the *FRaMED 2.0* repository into Eclipse.
     1. Select "File" -> "Import" to open the import wizard, select "Projects from Git" and hit "Next>".
