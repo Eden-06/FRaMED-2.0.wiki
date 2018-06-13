@@ -10,7 +10,7 @@
     * Family of Model Transformations
     * Configuration Generation
     * [[EditPolicy]]
-    * [[EditPolicy-ZOPP]
+    * [[EditPolicy-ZOPP]]
 * [[For Users | users]]
     * Beginners Introduction
     * [[Step-By-Step Installation|Install]]
