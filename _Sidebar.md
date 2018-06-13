@@ -1,5 +1,5 @@
 * [[Home]]
-* [[developers|For Developers]]
+* [[For Developers | developers]]
     * Setup Guide
     * Architecture
     * [[Intermediate Object Role Model]]
@@ -11,9 +11,9 @@
     * Configuration Generation
     * [[EditPolicy]]
     * [[EditPolicy-ZOPP]
-* [[users|For Users]]
+* [[For Users | users]]
     * Beginners Introduction
-    * [["Step-By-Step Installation"|Install]]
+    * [[Step-By-Step Installation|Install]]
     * Installation via Updatesite
     * [[First Steps]]
     * [[Example]]
