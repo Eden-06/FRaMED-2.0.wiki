@@ -27,10 +27,10 @@ Here, each step of the installation process is presented.
     5. Continue with "Next>" until you can "Finish" the project import.
 7. Import *CROM* repository via <https://github.com/Eden-06/CROM.git> in the same way.
     * Open the `src-gen/*.genmodel` and "Reload..." the model via the context menu (using the `model/crom_l1_composed.ecore` file)
-    * Afterwards, generate all classes via the context menu of the GenModel Editor.
     * Fix java level for the crom metamodel package:
        * `metamodel -> MetaInf -> Manifest.MF`: JavaSE-1.8
        * `metamodel -> genmodel -> Properties`: compliance level: 8.0
+    * Afterwards, generate all classes via the context menu of the GenModel Editor.
     * Right click on `org.rosi.crom.toformal` and open *"Properties..."*
     * There click on *"Builders"* and remove the `Invalid External Tool Builder`
 8. Start the **FRaMED 2.0** editor:
