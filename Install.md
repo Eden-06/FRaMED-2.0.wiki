@@ -32,6 +32,8 @@ Here, each step of the installation process is presented.
     * Fix java level for the crom metamodel package:
        * `metamodel -> MetaInf -> Manifest.MF`: JavaSE-1.8
        * `metamodel -> genmodel -> Properties`: compliance level: 8.0
+    * Right click on `org.rosi.crom.toformal` and open *"Properties..."*
+    * There click on *"Builders"* and remove the `Invalid External Tool Builder`
 8. Start the **FRaMED 2.0** editor:
    * Select `org.framed.iorm.ui`, `Run As -> Eclipse Application`
 
