@@ -9,6 +9,7 @@ Here, each step of the installation process is presented.
    * Install *Epsilon 1.2*
        * Search for `epsilon`
        * Select it, click on the *"Install"* link, and complete the installation   
+       * (Installing *Eugenia* is not required, so it can be discarded)
    * Install *FeatureIDE 3.5.0*
        * Search for `featureide`
        * Select it, click on the *"Install"* link, and complete the installation   
@@ -16,7 +17,6 @@ Here, each step of the installation process is presented.
    * Install *Graphiti*
        * Search for `graphiti`
        * Select it, click on *"Finish"*, and complete the installation
-       * (Installing *Eugenia* is not required, so it can be discarded)
    * Install *Xtext*
        * Search for `xtend`
        * Select it, click on *"Finish"*, and complete the installation
