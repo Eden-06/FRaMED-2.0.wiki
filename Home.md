@@ -5,5 +5,5 @@ Welcome to the github of <em>FRaMED 2</em>! <em>FRaMED</em> is the Full-fledged 
 See [install](https://github.com/Eden-06/FRaMED-2.0/wiki/Install) for step by step installation instructions
 
 ## License
-The *FRaMED* project is licensed under the __Eclipse Public License - v 1.0__.
+The *FRaMED* 2.0 project is licensed under the __Eclipse Public License - v 1.0__.
 
