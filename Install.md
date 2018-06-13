@@ -4,7 +4,7 @@ Here, each step of the installation process is presented.
 
 ## Installation
 
-1. Download, install, and start "Eclipse Modeling Tools" (version Oxygen) [\[here\]](https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/oxygen/3a).
+1. Download, install, and start "Eclipse Modeling Tools" (version Oxygen) [\[here\]](https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/oxygen3a).
 2. Install the following packages from the individual *update sites* via `Help -> Install New Software...`
 3. Install the following packages via `Help -> Marketplace`
    * Install *Epsilon 1.2*
