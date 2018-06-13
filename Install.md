@@ -1,29 +1,39 @@
-* Install exclipse oxygen 
-* Install packages from update sites `eclipse->install new stoftware`
-   * graphiti: `http://download.eclipse.org/graphiti/updates/0.14.0/`
-   * EMF SDK 2.2.5: `http://download.eclipse.org/modeling/emf/updates/releases/`
+[[HOME]] > [[USERS | users]] > [[STEP BY STEP INSTALLATION| Install]]
 
+Here, each step of the installation process is presented.
 
-* Install following packages via `Eclipse -> Eclipse Marketplace`
-  * FeatureIDE3.3.2
-  * epsilon
-  * xtend
-  * xtext
-  * emf compare
+## Installation
 
-
-* Import framed2 and crom code from github:
-  * `Eclipse->File-Import` select framed2 github repository
-  * `Eclipse->File-Import` select crom github repository `https://github.com/Eden-06/CROM`
-
-* Fix java level for crom metamodel package:
-  * metamodel--> MetaInf-> Manifest: java 1.8
-  * metamodel--> genmodel --> compliance level: 8
-
-* reload crom metamodel and `generate all` from context menu
-
-* Start Framed2 editor:
-   * select `org.framed.iorm.model.edit`, run as -> Eclipse application
+1. Download, install, and start "Eclipse Modeling Tools" (version Oxygen) [\[here\]](https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/oxygen/3a).
+2. Install the following packages from the individual *update sites* via `Help -> Install New Software...`
+3. Install the following packages via `Help -> Marketplace`
+   * Install *Epsilon 1.2*
+       * Search for `epsilon`
+       * Select it, click on the *"Install"* link, and complete the installation   
+   * Install *FeatureIDE 3.5.0*
+       * Search for `epsilon`
+       * Select it, click on the *"Install"* link, and complete the installation   
+4. Install the following *modeling components* via `Help -> Install Modeling Components`
+   * Install *Graphiti*
+       * Search for `graphiti`
+       * Select it, click on *"Finish"*, and complete the installation
+       * (Installing *Eugenia* is not required, so it can be discarded)
+   * Install *Xtext*
+       * Search for `xtend`
+       * Select it, click on *"Finish"*, and complete the installation
+5. Import the *FRaMED 2.0* repository into Eclipse.
+    1. Select "File" -> "Import" to open the import wizard, select "Projects from Git" and hit "Next>".
+    3. Enter <https://github.com/Eden-06/FRaMED-2.0.git> into the URI field and hit "Next>"
+    4. Only select the **developer** branch and continue with "Next>"
+    5. Continue with "Next>" until you can "Finish" the project import.
+7. Import *CROM* repository via <https://github.com/Eden-06/CROM.git> in the same way.
+    * Open the `src-gen/*.genmodel` and "Reload..." the model via the context menu (using the `model/crom_l1_composed.ecore` file)
+    * Afterwards, generate all classes via the context menu of the GenModel Editor.
+    * Fix java level for the crom metamodel package:
+       * `metamodel -> MetaInf -> Manifest.MF`: JavaSE-1.8
+       * `metamodel -> genmodel -> Properties`: compliance level: 8.0
+8. Start the **FRaMED 2.0** editor:
+   * Select `org.framed.iorm.ui`, `Run As -> Eclipse Application`
 
 
 
