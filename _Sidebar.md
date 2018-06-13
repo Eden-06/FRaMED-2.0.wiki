@@ -9,7 +9,7 @@
     * Palette Entry Visibility
     * Family of Model Transformations
     * Configuration Generation
-    * [[Edit Policies]]
+    * [[Edit Policies | EditPolicies]]
         * [[Edit Policy ZOPP]]
 * [[For Users | users]]
     * Beginners Introduction
