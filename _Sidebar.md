@@ -13,7 +13,7 @@
     * [[EditPolicy-ZOPP]
 * [[users|For Users]]
     * Beginners Introduction
-    * [[Install|Step-by-Step Installation]]
+    * [[install|Step-by-Step Installation]]
     * Installation via Updatesite
     * [[First Steps]]
     * [[Example]]
