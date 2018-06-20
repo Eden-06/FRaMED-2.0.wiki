@@ -18,9 +18,10 @@ canConnectInheritence() {
 ~~~~
 
 In FRaMED, Edit Policies depend on a feature configuration. This configuration can be changed by the user during runtime.
-Having Edit Policy Rules in java, makes it diffuclt to maintain and editing/update lots of EditPolicy rules.
+Those Edit Policy Rules need to be checked in many different places throughout the codebase. 
+That can make the maintainance of EditPolicy rules difficult and error prone. 
 
-FRaMED, Sirius, GMF and EuGENia use different approaches to write and maintain Edit Policies.
+FRaMED, Sirius, GMF and EuGENia use different approaches and abstractions to write and maintain Edit Policies.
 The following provides an overview of these different approaches.
 
 ***
@@ -61,43 +62,23 @@ The following criteria are used to compare different Editpolicy implementations:
 
 ![](https://raw.githubusercontent.com/nullsub/framed_editpolicy/master/editors.png)
 
+## Implementation in FRaMED-2
+* Editpolices are written in a custom DSL
+* * No changes to sourcecode necessary when changing editpolicies.
+* Editpolicies can be written in separate files.
+* * Supports File/Package based modularization.
 
-### DSL considerations
-example Policy:
-### old FRaMED-1 syntax
-~~~~
-p3_behavior : !(CommandName ORMAttributeOperationCreate && ParentType CompartmentType)
-~~~~
+### DSL:
+Policies are grouped by their actions (Create/Add/Reconnect/Start Fulfillment/Compartment).
+When an action is executed (e.g an Compartment is Created), all editpolcies corresponding to this action (Create Compartment) are ORed and checked.
 
-## Beschreibungen von Edit Policies in separaten Modulen
-* Aufteilen der Policies in Action und Constraints.
-* Policies werden mit OR verknüpft
+### DSL Syntax:
+The following is an example for an editpolicy which allows Add and Create of CompartmentTypes.
+`Add CompartmentType (Compartment_Types) when !InType(CompartmentType);`
+`Create CompartmentType (Compartment_Types) when !InType(CompartmentType);`
 
-Policies werden anhand ihrer Action (Create/Add/Reconnect/Start Fulfillment/Inheritance) gruppiert.
-Beim Prüfen einer Action werden die Constrains aller Module OR verknüpft.
-
-Falls Regeln eingeschränkt werden sollen (AND Verknüpfung), kann das Keyword override genutzt werden.
-
-### Beispiel:
-Im default Module wird Fulfillment von NaturalType zu CompartmentType erlaubt.
-In Module2 und Module3 werden noch DataType und CompartmentType als Source erlaubt.
-
-DefaultModule
-
-        Create Fulfillment {
-            true => isStepOut() and isSource(NaturalType) and isTarget(CompartmentType)
-        }
-
-Module2
-        Create Fulfillment {
-            FEATURE_X => isStepOut() and isSource(DataType) and isTarget(CompartmentType)
-        }
-
-Module3
-
-        Create Fulfillment {
-            FEATURE_Y => isStepOut() and isSource(CompartmentType) and isTarget(CompartmentType)
-        }
-
+### DSL semantics:
+Constraints for each action are ORed and checked.
+Reordering editpolcies or moving editpolcies to separate files has no impact on the way the rules are evaluated.
 
 ![](https://raw.githubusercontent.com/Eden-06/FRaMED-2.0/feature-editpolicy/org.framed.iorm.editpolicymodel/EditpolicymodelDiagram.png)
