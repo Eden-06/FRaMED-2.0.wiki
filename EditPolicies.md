@@ -8,18 +8,10 @@ Edit Policies are Rules responsible for user actions. Edit Policies are queried 
 
 of Objects/Shapes/Relations.
 
-### Example:
-Simple Edit Policy in pseudo code:
-~~~~
-canConnectInheritence() {
-    //do not allow Cyclic inheritence
-    return !isCyclic(inheritance);
-}
-~~~~
-
-In FRaMED, Edit Policies depend on a feature configuration. This configuration can be changed by the user during runtime.
-Those Edit Policy Rules need to be checked in many different places throughout the codebase. 
+### EditPolicies in editor Frameworks:
+Edit Policy rules need to be checked in many different places throughout the codebase. 
 That can make the maintainance of EditPolicy rules difficult and error prone. 
+Additionaly FRaMED editpolicies depend on a feature configuration. This configuration can be changed by the user during runtime.
 
 FRaMED, Sirius, GMF and EuGENia use different approaches and abstractions to write and maintain Edit Policies.
 The following provides an overview of these different approaches.
