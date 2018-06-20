@@ -80,7 +80,8 @@ Reordering editpolicies or moving editpolicies to separate files has no impact o
 ### Validation of Editpolices
 Editpolicies can be validated to find the following errors and problems in rules:
 Prüfen ob alle Policies notwendig sind:
-1. Exist rules which subsume othe rules?
+1. Exist rules which subsume other rules?
+
         Rule1:  ACTION X (f1) when c1;
         Rule2:  ACTION X (f2) when c2;
         Rule1 is obsolete and can be removed if:
