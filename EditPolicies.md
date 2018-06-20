@@ -55,10 +55,10 @@ The following criteria are used to compare different Editpolicy implementations:
 ![](https://raw.githubusercontent.com/nullsub/framed_editpolicy/master/editors.png)
 
 ## Implementation in FRaMED-2
-* Editpolices are written in a custom DSL
-* * No changes to sourcecode necessary when changing editpolicies.
+* Editpolices are written in a custom DSL.
+  * No changes to sourcecode necessary when changing editpolicies.
 * Editpolicies can be written in separate files.
-* * Supports File/Package based modularization.
+  * Supports File/Package based modularization.
 
 ### DSL:
 Policies are grouped by their actions (Create/Add/Reconnect/Start Fulfillment/Compartment).
@@ -67,10 +67,12 @@ When an action is executed (e.g an Compartment is Created), all editpolcies corr
 ### DSL Syntax:
 The following is an example for an editpolicy which allows Add and Create of CompartmentTypes.
 `Add CompartmentType (Compartment_Types) when !InType(CompartmentType);`
+
 `Create CompartmentType (Compartment_Types) when !InType(CompartmentType);`
 
 ### DSL semantics:
 Constraints for each action are ORed and checked.
 Reordering editpolcies or moving editpolcies to separate files has no impact on the way the rules are evaluated.
 
+### underlying model for DSL
 ![](https://raw.githubusercontent.com/Eden-06/FRaMED-2.0/feature-editpolicy/org.framed.iorm.editpolicymodel/EditpolicymodelDiagram.png)
