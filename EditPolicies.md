@@ -76,3 +76,17 @@ Reordering editpolicies or moving editpolicies to separate files has no impact o
 
 ### underlying model for DSL
 ![](https://raw.githubusercontent.com/Eden-06/FRaMED-2.0/feature-editpolicy/org.framed.iorm.editpolicymodel/EditpolicymodelDiagram.png)
+
+### Validation of Editpolices
+Editpolicies can be validated to find the following errors and problems in rules:
+Prüfen ob alle Policies notwendig sind:
+1. Exist rules which subsume othe rules?
+        Rule1:  ACTION X (f1) when c1;
+        Rule2:  ACTION X (f2) when c2;
+        Rule1 is obsolete and can be removed if:
+                f1 subsumes f2
+                and
+                c1 subsumes c2
+   
+2. Are all feature- and constraintexpressions satisfiable?
+
