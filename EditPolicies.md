@@ -67,6 +67,7 @@ When an action is executed (e.g an Compartment is Created), all editpolcies corr
 ### DSL Syntax:
 The following is an example for an editpolicy which allows Add and Create of CompartmentTypes.
 `Add CompartmentType (Compartment_Types) when !InType(CompartmentType);
+
 Create CompartmentType (Compartment_Types) when !InType(CompartmentType);`
 
 ### DSL semantics:
