@@ -62,7 +62,7 @@ The following criteria are used to compare different Editpolicy implementations:
 
 ### DSL:
 Policies are grouped by their actions (Create/Add/Reconnect/Start Fulfillment/Compartment).
-When an action is executed (e.g an Compartment is Created), all editpolcies corresponding to this action (Create Compartment) are ORed and checked.
+When an action is executed (e.g an Compartment is Created), all editpolicies corresponding to this action (Create Compartment) are ORed and checked.
 
 ### DSL Syntax:
 The following is an example for an editpolicy which allows Add and Create of CompartmentTypes.
@@ -72,7 +72,7 @@ The following is an example for an editpolicy which allows Add and Create of Com
 
 ### DSL semantics:
 Constraints for each action are ORed and checked.
-Reordering editpolcies or moving editpolcies to separate files has no impact on the way the rules are evaluated.
+Reordering editpolicies or moving editpolicies to separate files has no impact on the way the rules are evaluated.
 
 ### underlying model for DSL
 ![](https://raw.githubusercontent.com/Eden-06/FRaMED-2.0/feature-editpolicy/org.framed.iorm.editpolicymodel/EditpolicymodelDiagram.png)
