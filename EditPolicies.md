@@ -39,12 +39,12 @@ The following criteria are used to compare different Editpolicy implementations:
 4. Conflict awareness
     * Aan conflicting policies be identified?
 
-5. Uses Feature Configuration
+5. Configuration Dependent
     * Are policies evaluated based on feature configuration?
 
 ***
 
-|            | Expressiveness  | Changeability | Complementing policies | Modularity  | Conflict awareness | Feature Configuration | 
+|            | Expressiveness  | Changeability | Complementing policies | Modularity  | Conflict awareness | Configuration Dependent | 
 |------------| --------------- |---------------| -----------------|------------------------|-------|-----|
 |     GEF    |  any, Java Code |  Sourcecoude  | complementable in Sourcecode | using separate classes |  No   | No  |
 |  graphiti  |  any, Java Code |  Sourcecoude  | Fully extensible | using separate classes |  No   | No  |
