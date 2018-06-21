@@ -10,7 +10,7 @@ of Objects/Shapes/Relations.
 
 ### EditPolicies in editor Frameworks:
 Edit Policy rules need to be checked in many different places throughout the codebase. 
-That can make the maintainance of EditPolicy rules difficult and error prone. 
+That can make the maintenance of EditPolicy rules difficult and error prone. 
 Additionaly FRaMED editpolicies depend on a feature configuration. This configuration can be changed by the user during runtime.
 
 FRaMED, Sirius, GMF and EuGENia use different approaches and abstractions to write and maintain Edit Policies.
