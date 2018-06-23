@@ -11,3 +11,12 @@ Note that all cardinalities (of relations, role groups, and compartment type chi
 
 Within the editor, some things look a bit different - but of course it does not matter in which angle relations are drawn. Instead of showing sub-models within the enclosing compartment type, the editor will only list the contained roles in the top-level view.
 
+![CROM Model](Images/bank_crom.png)
+
+In order to inspect the child models you need to step into the compartment type (via the right click context menu). The following screenshots show the sub-models of the Bank and the Transaction compartment type.
+
+![show bank details](Images/step_in_bank.png)
+
+![show transaction details](Images/step_in_ta.png)
+
+In order to inspect the child models you need to step into the compartment type (via the right click context menu). The following screenshots show the sub-models of the Bank and the Transaction compartment type.
