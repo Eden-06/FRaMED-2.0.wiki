@@ -55,7 +55,7 @@ The following criteria are used to compare different Editpolicy implementations:
 ![](https://raw.githubusercontent.com/nullsub/framed_editpolicy/master/editors.png)
 
 ## Implementation in FRaMED-2
-* Editpolices are written in a custom DSL.
+* Editpolices are written in a [cusom DSL](https://github.com/Eden-06/EditpolicyDSL).
   * No changes to sourcecode necessary when changing editpolicies.
 * Editpolicies can be written in separate files.
   * Supports File/Package based modularization.
