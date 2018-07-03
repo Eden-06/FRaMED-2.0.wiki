@@ -17,6 +17,6 @@ In order to inspect the child models you need to step into the compartment type 
 
 ![show bank details](Images/step_in_bank.png)
 
-![show transaction details](Images/step_in_ta.png)
+![show transaction details](Images/step_in_transaction.png)
 
 In order to inspect the child models you need to step into the compartment type (via the right click context menu). The following screenshots show the sub-models of the Bank and the Transaction compartment type.
