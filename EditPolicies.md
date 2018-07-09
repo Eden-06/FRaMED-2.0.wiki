@@ -32,8 +32,6 @@ The following criteria are used to compare different Editpolicy implementations:
 4. Configuration Dependent
     * Are policies evaluated based on feature configuration?
 
-***
-
 |            | Policy rule language |   Modularity    | Conflict awareness | Configuration Dependent | 
 |------------| -------------------- |-----------------|--------------------|-------------------------|
 |     GEF    |  any, Java Code      | using separate classes |      No     |            No           |
