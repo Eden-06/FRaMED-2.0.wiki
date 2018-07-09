@@ -49,8 +49,8 @@ The following criteria are used to compare different Editpolicy implementations:
 |     GEF    |  any, Java Code |  Sourcecoude  | complementable in Sourcecode | using separate classes |  No   | No  |
 |  graphiti  |  any, Java Code |  Sourcecoude  | Fully extensible | using separate classes |  No   | No  |
 | GMF/Sirius | Aceleo/AQL, java accessible | GUI Editor | extendable using separate trees | none | No | using custom expressions |
-|FRaMED-1 DSL|  custom DSL, based on custom Model     |  DSL-Editor   | Fully extensible | No, only one DSL file  | Todo  | Yes |
-|FRaMED-2 DSL|  custom DSL, based on custom Model     |  DSL-Editor   | Fully extensible | Yes, separate DSL files | Todo  | Yes |
+|FRaMED-1 DSL|  custom DSL, based on custom Model     |  DSL-Editor   | Fully extensible | No, only one DSL file  | No  | Yes |
+|FRaMED-2 DSL|  custom DSL, based on custom Model     |  DSL-Editor   | Fully extensible | Yes, separate DSL files | Yes  | Yes |
 
 ![](https://raw.githubusercontent.com/nullsub/framed_editpolicy/master/editors.png)
 
