@@ -18,33 +18,29 @@ The following provides an overview of these different approaches.
 
 ***
 The following criteria are used to compare different Editpolicy implementations:
-1. Expressiveness
-    * What kind of expressions can be evaluated?
-
-2. Changeability
-    * How are policies configured?
-    * Possibilities:
-      * modifying the editors sourcecode.
-      * configuration via separate configuration file.
+1. Policy rule language
+    * How are policy rules written?
+      * modifying the editors sourcecode?
+      * declaration in separate editpolicy files?
 
 2. Modularity
     * Can policies be split up in separate modules?
 
 3. Conflict awareness
-    * Aan conflicting policies be identified?
+    * Can conflicting policies be identified?
 
 4. Configuration Dependent
     * Are policies evaluated based on feature configuration?
 
 ***
 
-|            | Expressiveness  | Changeability | Modularity     | Conflict awareness | Configuration Dependent | 
-|------------| --------------- |---------------| ---------------|--------------------|-------------------------|
-|     GEF    |  any, Java Code |  Sourcecoude  | using separate classes |       No   | No                      |
-|  graphiti  |  any, Java Code |  Sourcecoude  | using separate classes |       No   | No                      |
-| GMF/Sirius | Aceleo/AQL, java accessible | GUI Editor | none          | No        | using custom expressions |
-|FRaMED-1 DSL|  custom DSL, based on custom Model |  DSL-Editor | No, only one DSL file   | No   | Yes         |
-|FRaMED-2 DSL|  custom DSL, based on custom Model |  DSL-Editor | Yes, separate DSL files | Yes  | Yes         |
+|            | Expressiveness  | Modularity     | Conflict awareness | Configuration Dependent | 
+|------------| --------------- |----------------|--------------------|-------------------------|
+|     GEF    |  any, Java Code | using separate classes |     No     |            No           |
+|  graphiti  |  any, Java Code | using separate classes  |    No     |            No           |
+| GMF/Sirius | Aceleo/AQL, +java-access (GUI Editor) | none |   No   | with custom expressions |
+|FRaMED-1 DSL|  custom DSL, based on custom Model | No, only one DSL file   | No   | Yes       |
+|FRaMED-2 DSL|  custom DSL, based on custom Model | Yes, separate DSL files | Yes  | Yes       |
 
 ![](https://raw.githubusercontent.com/nullsub/framed_editpolicy/master/editors.png)
 
