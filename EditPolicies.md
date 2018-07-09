@@ -34,8 +34,8 @@ The following criteria are used to compare different Editpolicy implementations:
 
 |            | Policy rule language |   Modularity    | Conflict awareness | Configuration Dependent | 
 |------------| -------------------- |-----------------|--------------------|-------------------------|
-|     GEF    |  any, Java Code      | using separate classes |      No     |            No           |
-|  graphiti  |  any, Java Code      | using separate classes |      No     |            No           |
+|     GEF    |  any, Java Code      | No |      No     |            No           |
+|  graphiti  |  any, Java Code      | No |      No     |            No           |
 | GMF/Sirius | Aceleo/AQL, +java-access (GUI Editor) | none |       No     | with custom expressions |
 |FRaMED-1 DSL| custom DSL, based on custom Model | No, only one DSL file   | No   |     Yes          |
 |FRaMED-2 DSL| custom DSL, based on custom Model | Yes, separate DSL files | Yes  |     Yes          |
