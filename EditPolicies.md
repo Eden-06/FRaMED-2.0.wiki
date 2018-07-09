@@ -30,7 +30,7 @@ The following criteria are used to compare different Editpolicy implementations:
     * Can conflicting policies be identified?
 
 4. Configuration Dependent
-    * Are policies evaluated based on feature configuration?
+    * Are policies evaluated based on a feature configuration?
 
 |            | Policy rule language |   Modularity    | Conflict awareness | Configuration Dependent | 
 |------------| -------------------- |-----------------|--------------------|-------------------------|
