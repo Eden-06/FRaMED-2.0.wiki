@@ -36,7 +36,7 @@ The following criteria are used to compare different Editpolicy implementations:
     * Expression need to be compiled before execution
 
 |           | Constraint language |   Modularity    | Conflict awareness | Configuration dependent | Compilation required |
-|-----------| --------------------|-----------------|--------------------|-------------------------|-----|
+|-----------| ---------------------------------------------------|-----------------|--------------------|-------------------------|-----|
 |     GEF   |      Java Code      |         No      |             No     |            No           | Yes |
 |  Graphiti |      Java Code      |         No      |             No     |            No           | Yes  |
 | GMF/Sirius| Aceleo/AQL, +java-access (GUI Editor) | No file level modularity |      No     | with custom expressions | No  |
