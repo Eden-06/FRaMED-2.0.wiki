@@ -32,9 +32,6 @@ The following criteria are used to compare different Editpolicy implementations:
 4. Configuration Dependent
     * Are policies evaluated based on a feature configuration?
 
-5. Compilation Required
-    * Expression need to be compiled before execution
-
 |            | Constraint language |   Modularity    | Conflict awareness | Configuration dependent | 
 |------------| --------------------|-----------------|--------------------|-------------------------|
 |     GEF    |      Java Code      |         No      |             No     |            No           | 
