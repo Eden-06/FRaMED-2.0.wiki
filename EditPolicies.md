@@ -35,13 +35,13 @@ The following criteria are used to compare different Editpolicy implementations:
 5. Compilation Required
     * Expression need to be compiled before execution
 
-|           | Constraint language |   Modularity    | Conflict awareness | Configuration dependent | 
-|-----------| --------------------|-----------------|--------------------|-------------------------|
-|     GEF   |      Java Code      |         No      |             No     |            No           | 
-|  Graphiti |      Java Code      |         No      |             No     |            No           |
-| GMF/Sirius| Aceleo/AQL, +java-access (GUI Editor) | No file level modularity |      No     | with custom expressions |
-|  FRaMED-1 | DSL, with custom Model | No, only one DSL file  | No   |     Yes          | 
-|  FRaMED-2 | DSL, with custom Model | Yes, separate DSL files | Yes  |     Yes          | 
+|            | Constraint language |   Modularity    | Conflict awareness | Configuration dependent | 
+|------------| --------------------|-----------------|--------------------|-------------------------|
+|     GEF    |      Java Code      |         No      |             No     |            No           | 
+|  Graphiti  |      Java Code      |         No      |             No     |            No           |
+| GMF/Sirius | Aceleo/AQL, +java-access (GUI Editor) | No file level modularity |      No     | with custom expressions  |
+| FRaMED-SPL | DSL, with custom Model | No, only one DSL file  | No   |     Yes          | 
+|  FRaMED-2  | DSL, with custom Model | Yes, separate DSL files | Yes  |     Yes          | 
 
 ![](https://raw.githubusercontent.com/nullsub/framed_editpolicy/master/editors.png)
 
