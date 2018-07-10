@@ -18,7 +18,7 @@ The following provides an overview of these different approaches.
 
 ***
 The following criteria are used to compare different Editpolicy implementations:
-1. Policy rule language
+1. Constraint language
     * How are policy rules written?
       * modifying the editors sourcecode?
       * declaration in separate editpolicy files?
@@ -32,12 +32,12 @@ The following criteria are used to compare different Editpolicy implementations:
 4. Configuration Dependent
     * Are policies evaluated based on a feature configuration?
 
-|            | Policy rule language |   Modularity    | Conflict awareness | Configuration Dependent | 
-|------------| -------------------- |-----------------|--------------------|-------------------------|
-|     GEF    |  any, Java Code      | No |      No     |            No           |
-|  graphiti  |  any, Java Code      | No |      No     |            No           |
-| GMF/Sirius | Aceleo/AQL, +java-access (GUI Editor) | none |       No     | with custom expressions |
-|FRaMED-1 DSL| custom DSL, based on custom Model | No, only one DSL file   | No   |     Yes          |
+|            | Constraint language |   Modularity    | Conflict awareness | Configuration Dependent | 
+|------------| --------------------|-----------------|--------------------|-------------------------|
+|     GEF    |      Java Code      |         No      |             No     |            No           |
+|  graphiti  |      Java Code      |         No      |             No     |            No           |
+| GMF/Sirius | Aceleo/AQL, +java-access (GUI Editor) | none |      No     | with custom expressions |
+|FRaMED-1 DSL| custom DSL, based on custom Model | No, only one DSL file  | No   |     Yes          |
 |FRaMED-2 DSL| custom DSL, based on custom Model | Yes, separate DSL files | Yes  |     Yes          |
 
 ![](https://raw.githubusercontent.com/nullsub/framed_editpolicy/master/editors.png)
