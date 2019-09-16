@@ -6,17 +6,17 @@ Here, each step of the installation process is presented.
 
 1. Download, install, and start "Eclipse Modeling Tools" (version Photon) [\[here\]](https://www.eclipse.org/downloads/packages/release/photon/r/eclipse-modeling-tools).
 2. Install the following packages via `Help -> Eclipse Marketplace`
-    * Install *Epsilon 1.5*
+    * Install *Epsilon 1.5.1*
         * Search for `epsilon`
         * Select it, click on the *"Install"* link, and complete the installation   
         * (Installing *Eugenia* is not required, so it can be discarded)
-    * Install *FeatureIDE 3.5.1*
+    * Install *FeatureIDE 3.6.0*
         * Search for `featureide`
         * Select it, click on the *"Install"* link, and complete the installation
-    * Install *Xtext 2.11.0*
+    * Install *Xtext 2.19.0*
         * Search for `xtext`
         * Select it, click on the *"Install"* link, and complete the installation
-    * Install *Xtend 2.11.0*
+    * Install *Xtend 2.19.0*
         * Search for `xtend`
         * Select it, click on the *"Install"* link, and complete the installation    
 3. Install *Graphiti 0.15.0* via `Help -> Install New Software …`
